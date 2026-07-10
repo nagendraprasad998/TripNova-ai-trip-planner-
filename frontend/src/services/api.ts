@@ -2,7 +2,7 @@ import axios from 'axios';
 import { auth, isMockFirebase } from './firebase';
 
 const api = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL || 'https://tripnova-zcd7.onrender.com/api',
+  baseURL: process.env.NEXT_PUBLIC_API_URL || 'https://tripnova-2a3f.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },
