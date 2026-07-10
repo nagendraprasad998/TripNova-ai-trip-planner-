@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Compass, Twitter, Github, Linkedin, Mail } from 'lucide-react';
+import { Compass, Mail } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -23,15 +23,9 @@ export default function Footer() {
               Your personal AI travel architect. Experience seamless, highly-curated itineraries and plan the perfect getaway in seconds.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-                <Twitter className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-                <Github className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-                <Linkedin className="h-5 w-5" />
-              </a>
+              <a href="#" className="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 font-bold transition-colors">X</a>
+              <a href="#" className="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 font-bold transition-colors">GH</a>
+              <a href="#" className="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 font-bold transition-colors">IN</a>
             </div>
           </div>
 
@@ -41,7 +35,6 @@ export default function Footer() {
             <ul className="space-y-3">
               <li><Link href="/#features" className="text-sm text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400 transition-colors">Features</Link></li>
               <li><Link href="/#destinations" className="text-sm text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400 transition-colors">Popular Destinations</Link></li>
-              <li><Link href="/#pricing" className="text-sm text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400 transition-colors">Pricing</Link></li>
               <li><Link href="/create-trip" className="text-sm text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400 transition-colors">Create Trip</Link></li>
             </ul>
           </div>

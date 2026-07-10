@@ -28,7 +28,6 @@ export default function Navbar() {
     { name: 'Discover', href: '/#destinations' },
     { name: 'Features', href: '/#features' },
     { name: 'How It Works', href: '/#how-it-works' },
-    { name: 'Pricing', href: '/#pricing' },
   ];
 
   const activeLink = (href: string) => pathname === href;

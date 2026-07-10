@@ -48,7 +48,7 @@ export default function LandingPage() {
           
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link 
-              href="/create-trip" 
+              href="/signup" 
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white rounded-2xl font-semibold text-lg shadow-xl shadow-indigo-600/30 hover:scale-105 transition-all duration-200"
             >
               Start Planning Free <ArrowRight className="h-5 w-5" />
@@ -134,60 +134,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Pricing */}
-      <section id="pricing" className="py-24 bg-slate-50 dark:bg-slate-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">Simple, transparent pricing</h2>
-            <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Start planning for free, upgrade when you need advanced features.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            {/* Free Tier */}
-            <div className="glass-panel p-8 rounded-3xl border border-slate-200 dark:border-slate-800">
-              <h3 className="text-2xl font-bold mb-2">Basic Wanderer</h3>
-              <div className="flex items-baseline gap-2 mb-6">
-                <span className="text-5xl font-bold">$0</span>
-                <span className="text-slate-500 dark:text-slate-400">/ forever</span>
-              </div>
-              <ul className="space-y-4 mb-8">
-                {['3 AI Trips per month', 'Basic day-wise itinerary', 'Standard hotel recommendations', 'Export to PDF'].map((feat, i) => (
-                  <li key={i} className="flex items-center gap-3">
-                    <CheckCircle className="h-5 w-5 text-indigo-500" />
-                    <span className="text-slate-600 dark:text-slate-300">{feat}</span>
-                  </li>
-                ))}
-              </ul>
-              <Link href="/signup" className="block w-full py-4 text-center rounded-xl glass-panel border font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-                Start for Free
-              </Link>
-            </div>
-
-            {/* Pro Tier */}
-            <div className="relative p-8 rounded-3xl bg-slate-900 dark:bg-indigo-950 border border-indigo-500 text-white shadow-2xl shadow-indigo-500/20 transform md:-translate-y-4">
-              <div className="absolute top-0 right-8 transform -translate-y-1/2 bg-indigo-500 text-white px-3 py-1 rounded-full text-sm font-bold tracking-wide uppercase">
-                Most Popular
-              </div>
-              <h3 className="text-2xl font-bold mb-2">Pro Explorer</h3>
-              <div className="flex items-baseline gap-2 mb-6">
-                <span className="text-5xl font-bold">$12</span>
-                <span className="text-indigo-200">/ month</span>
-              </div>
-              <ul className="space-y-4 mb-8">
-                {['Unlimited AI Trips', 'Interactive AI Chat Assistant', 'Live Flight & Hotel Links', 'Advanced Expense Tracking', 'Collaborative planning'].map((feat, i) => (
-                  <li key={i} className="flex items-center gap-3">
-                    <CheckCircle className="h-5 w-5 text-indigo-400" />
-                    <span className="text-slate-200">{feat}</span>
-                  </li>
-                ))}
-              </ul>
-              <Link href="/signup" className="block w-full py-4 text-center rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white font-bold transition-colors">
-                Upgrade to Pro
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

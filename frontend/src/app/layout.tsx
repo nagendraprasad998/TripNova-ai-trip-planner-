@@ -1,10 +1,14 @@
 import type { Metadata } from 'next';
+import { Inter, Outfit } from 'next/font/google';
 import { AuthProvider } from '../contexts/AuthContext';
 import { ThemeProvider } from '../contexts/ThemeContext';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import AIChatWidget from '../components/AIChatWidget';
 import './globals.css';
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' });
 
 export const metadata: Metadata = {
   title: 'RoamAI | AI Trip Planner',
